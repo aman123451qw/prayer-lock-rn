@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Prayer Lock",
+    "slug": "prayer-lock",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#e5e5de" },
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#e5e5de" } }
+  }
+}
